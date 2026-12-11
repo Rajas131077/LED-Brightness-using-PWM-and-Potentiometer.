@@ -32,7 +32,6 @@ The PWM value is then sent to a PWM-enabled digital pin using `analogWrite()`.
 * PWM value **0** → LED OFF
 * PWM value **255** → LED maximum brightness
 * Intermediate values → Corresponding LED brightness
-
 ### 5. Circuit Diagram
 
 ```text
@@ -50,8 +49,6 @@ The PWM value is then sent to a PWM-enabled digital pin using `analogWrite()`.
               |                |                    LED
               +----------------+
 ```
-
-**Potentiometer connections:**
 
 * One outer pin → **5V**
 * Other outer pin → **GND**
@@ -138,3 +135,4 @@ Potentiometer: 1023 PWM: 255
 ### 9. Result
 
 Thus, the **brightness of the LED was successfully controlled using PWM and a potentiometer**. As the potentiometer was rotated, the analog input value changed and the corresponding PWM output varied, thereby changing the LED brightness.
+
